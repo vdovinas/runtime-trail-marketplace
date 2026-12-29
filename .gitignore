@@ -1,0 +1,23 @@
+# Local publication notes, not part of the public documentation.
+.release-checklist.md
+
+# Do not accidentally publish build outputs, IDE metadata or recordings.
+.idea/
+*.iml
+target/
+build/
+*.jar
+# Upstream license report uses directory names ending in .jar; allow directories only.
+!licenses/**/
+*.zip
+*.class
+*.rtrail
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.jks
+*.p12
+.DS_Store
+Thumbs.db
